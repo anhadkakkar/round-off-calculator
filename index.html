@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Round Off Calculator</title>
+        <style>
+            body{
+    text-align: center;
+    background-image: url(https://t3.ftcdn.net/jpg/02/06/14/56/360_F_206145642_ch7d799Dq38xZfRQjEAYRLaYS9jsmezF.jpg);
+    background-repeat: no-repeat;
+    background-size:cover ;
+}
+h1{
+    color: lightblue;
+}
+h2{
+    color: turquoise;
+}
+button{
+    background-color: lightblue;
+    padding: 5px;
+}
+h3{
+    color: lightskyblue;
+}
+label{
+    color: white;
+}
+        </style>
+    </head>
+    <body>
+        <h1>Round OFF Calculator </h1>
+        <h2>INPUT THE NUMBER</h2>
+        <label>Enter a value</label>
+        <input type="number" placeholder="enter a value" id="input">
+        <button onclick="roundOffCalculator()">Round OFF</button>
+        <h3 id="result"></h3>
+        <script>
+            function roundOffCalculator(){
+                let num = document.getElementById("input").value;
+                if(num === ""){
+                    alert("please enter a value");
+                }
+                let roundedNum = Math.round(Number(num));
+                document.getElementById("result").innerHTML = "Rounded Value: "+ roundedNum ;
+
+            }
+        </script>
+   </body>
+</html>
